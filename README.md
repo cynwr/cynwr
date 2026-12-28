@@ -2,6 +2,12 @@
 
 I work in dealership operations and build tools to catch mistakes as information moves between people and software. I also write about a question behind these projects. When can we trust a tool enough to stop checking its work?
 
+## Story Maker
+
+[Read the project overview](story-maker/Story_Maker_Preview.md) · [View the battery replacement demo (PDF)](story-maker/Story_Maker_Dealership_Demo.pdf)
+
+## All Father
+
 Here are three small experiments from my personal automation project, All Father. Everything you need to read them is on this page.
 
 ## 1. Can a report add up and still leave records out?
